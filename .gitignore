@@ -160,3 +160,11 @@ cython_debug/
 #.idea/
 .DS_Store
 .chroma_db/
+.vscode/launch.json
+.vscode/settings.json
+chroma_db/chroma.sqlite3
+chroma_db/dc7f6bc9-3948-42ef-81ca-45097ee4cd52/data_level0.bin
+chroma_db/dc7f6bc9-3948-42ef-81ca-45097ee4cd52/header.bin
+chroma_db/dc7f6bc9-3948-42ef-81ca-45097ee4cd52/index_metadata.pickle
+chroma_db/dc7f6bc9-3948-42ef-81ca-45097ee4cd52/length.bin
+chroma_db/dc7f6bc9-3948-42ef-81ca-45097ee4cd52/link_lists.bin
